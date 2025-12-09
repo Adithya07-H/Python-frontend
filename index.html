@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+      body{
+          body {
+      background: #f0f2f5;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .login-card {
+      width: 350px;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+      background: white;
+    }
+      }
+  </head>
+  <body>
+
+  <div class="login-card">
+    <h3 class="text-center mb-3">Login</h3>
+
+    <div class="mb-3">
+      <label class="form-label">Username</label>
+      <input type="text" class="form-control" id="username" placeholder="Enter Username">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Password</label>
+      <input type="password" class="form-control" id="password" placeholder="Enter Password">
+    </div>
+
+    <button class="btn btn-primary w-100" onclick="login()">Login</button>
+
+    <p id="msg" class="text-center mt-3 fw-bold"></p>
+  </div>
+
+  <script>
+    function login() {
+      let user = document.getElementById("username").value;
+      let pass = document.getElementById("password").value;
+
+      // Simple login validation
+      if (user === "admin" && pass === "1234") {
+        document.getElementById("msg").innerHTML = "Login Successful!";
+        document.getElementById("msg").style.color = "green";
+      } else {
+        document.getElementById("msg").innerHTML = "Invalid Username or Password";
+        document.getElementById("msg").style.color = "red";
+      }
+    }
+  </script>
+
+  <!-- Bootstrap JS CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">INTEL</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="https://www.google.com/aclk?sa=L&ai=DChsSEwjmjaCNvoyRAxWlpGYCHQJIFCkYACICCAEQARoCc20&ae=2&co=1&ase=2&gclid=Cj0KCQiAoZDJBhC0ARIsAERP-F-BqiXa5wEnu4r6F6S8xQEkkRqDUhygLnbmhqkTrS3lKO4bCEkfb0YaAp3cEALw_wcB&cid=CAASuwHkaLDJ2vveRi8Ot0l8_ky2AMhBFfJcCUp6Sz7-VPT_LqSCoYbCw1RW_9Ol2opTWU9diWZWBu5a7zKEOu0ozdvthJRHjQprHktXfg9gqC_UbeLUckk_WewFu_lMEmtDdq6l6YV_4O9ZLWMN2JjtzuN9erKkH4b_FAXxSgnF55c2R1jJCWl6lZYQC1w7VOqm1GBOHTaDu5hfeRDn9QSeYElL2nuPDgjLs4Axycrfcc7jqUseVPsCpPJek6ZG&cce=2&category=acrcp_v1_71&sig=AOD64_2G8LuRaREbfuyDcvdeTpdqX4iLmA&q&nis=4&adurl&ved=2ahUKEwjls5qNvoyRAxWEoWMGHYlJBYIQ0Qx6BAgUEAE">products</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">login</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">support</a></li>
+            <li><a class="dropdown-item" href="#">Solutions</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">developers</a></li>
+          </ul>
+        </li>
+        
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+
+
+
+<div id="carouselExampleCaptions" class="carousel slide carousel-fade" data-ride="corousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://www.hdwallpapers.in/download/laptop_ultra_4k_hd_desktop_background-3840x2160.jpg" class="d-block w-100" alt="..." width="1600" height="650">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>web developer</h5> 
+        <p>welcome to coding development  web site  </p>
+         <a href="https://web.dev/">
+        <button class="btn btn-danger">techonlogy</button>
+        <button class="btn btn-primary">web developer</button>
+        <button class="btn btn-success">tec</button>
+        </a>
+      </div>  
+    </div>
+    <div class="carousel-item">
+      <img src="https://cdn.mos.cms.futurecdn.net/ZuAxQfqAaYTNRwPxarbksk-1200-80.jpg" class="d-block w-100" alt="..." width="1600" height="650">
+      <div class="carousel-caption d-none d-md-block">
+       <h5>Welcome to coder</h5>
+        <p>  laptop news, development</p>
+        <button class="btn btn-danger">techonlogy</button>
+        <button class="btn btn-primary">web developer</button>
+        <button class="btn btn-success">tec</button>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://dlcdnrog.asus.com/rog/media/1546863952392.webp" class="d-block w-100" alt="..." width="1600" height="650">
+      <div class="carousel-caption d-none d-md-block">
+    <h5></h5>
+        <p>laptop news, development </p>
+        <button class="btn btn-danger">techonlogy</button>
+        <button class="btn btn-primary">web developer</button>
+        <button class="btn btn-success">tec</button>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<div class="row row-cols-1 row-cols-md-2 g-4">
+  <div class="col">
+    <div class="card">
+      <img src="https://nz-media.apjonlinecdn.com/wysiwyg/blog/colourful-hp-laptops-to-fit-any-style/HP_Pavilion_14-inch_Laptop.jpg" class="card-img-top" alt="..." height="450">
+      <div class="card-body">
+        <h5 class="card-title">Find the HP World Store nearest to you</h5>
+        <p class="card-text">Experience the trusted reliability of HP combined with next-gen AI that delivers faster performance and all-day battery life—powering your favorite apps as AI becomes part of everything you do..'''</p>
+        <a href="https://www.google.com/aclk?sa=L&ai=DChsSEwjspsK1_YmRAxU-xDwCHXRyMLAYACICCAEQABoCc2Y&ae=2&aspm=1&co=1&ase=2&gclid=CjwKCAiA_orJBhBNEiwABkdmjNuQ2zFVOEN5w6Ms4qhbJfQIuryZ638GE5MRLiOIO03lMSEH3NNPxhoCX8QQAvD_BwE&cid=CAASuwHkaOaJQNiWyzFxSaXI1yRO3WrVEtr4g1LjoNY3xTYzk5_TWFOt52ySDTEMou-e9coXG_y3tbeKj1JbcoItWB-WIAuY7DiBc71xIjlB9GNJOV_ISf0TqiB-j2dw-n5a7hP7DxVkldjRtmAZkinvngqxlwzS_keQOU7fKPAbojMvKX-AYCSDlD_Xor3mvvABSPSlER1hS9jFHknj6t1Pl-bYyI341BfFfIBvB4YSOmUCSqUfGug7t8DHlwAe&cce=2&category=acrcp_v1_35&sig=AOD64_0pMW0lQj1fIGSh0e3hTepIL9MuXA&q&nis=4&adurl&ved=2ahUKEwii8Ly1_YmRAxUcUWcHHRZQI0oQ0Qx6BAgMEAE" class="btn btn-primary">Go somewhere</a>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="https://microless.com/cdn/products/eecca2fc45248e8d9a2e7b9527e80c46-hi.jpg"class="card-img-top" alt="..." width="280" height="450">
+      <div class="card-body">
+        <h5 class="card-title">Laptops</h5>
+        <p class="card-text">ProArt Studiobooks combine professional-grade performance with wide-gamut, color-accurate displays, ideal for content creation in studios or on the go.</p>
+        <a href="https://www.asus.com/in/proart/laptops-home/" class="btn btn-primary">Go somewhere</a>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="https://jslaptop.com/cdn/shop/files/51a-G9CQm6L._AC_SL1000.jpg?v=1711909454" class="card-img-top" alt="..." height="500">
+      <div class="card-body">
+        <h5 class="card-title"></h5>
+        <p class="card-text">Trusty quality for business. With enhanced security features & tested against extreme conditions.</p>
+        <a href="https://www.lenovo.com/in/en/laptops/?srsltid=AfmBOooqbSHbkKSQd4OVZYPBP9McsGcT_l0MO1CRgP7BaE3zlwWUL2xk" class="btn btn-primary">Go somewhere</a>
+      </div>
+    </div>
+  </div>
+  <div class="col">
+    <div class="card">
+      <img src="https://cdn.mos.cms.futurecdn.net/FUi2wwNdyFSwShZZ7LaqWf.jpg" class="card-img-top" alt="...">
+      <div class="card-body">
+        <h5 class="card-title">Card title</h5>
+        <p class="card-text">Dell is one of the world’s leading laptop manufacturers, known for reliability, build quality, and strong customer support. Their laptops cover many categories—from basic home use to high-end business and gaming machines.</p>
+        <a href="https://www.dell.com/en-in/shop/dell-laptops/scr/laptops" class="btn btn-primary">Go somewhere</a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card text-center">
+  <div class="card-header">
+    Featured
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">Laptop Media</h5>
+    <p class="card-text">With supporting text below as a natural lead-in to additional content.</p>
+    <a href="https://laptopmedia.com/in/specs/" class="btn btn-primary">Go somewhere</a>
+  </div>
+  <div class="card-footer text-body-secondary">
+    2 days ago
+  </div>
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Email address</label>
+  <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Example textarea</label>
+  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+</div>
+<div class="card">
+  <div class="card-header">
+    Featured
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">Special title treatment</h5>
+    <p class="card-text">With supporting text below as a natural lead-in to additional content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            margin: 0;
+            padding: 0;
+        }
+
+        .contact-box {
+            width: 400px;
+            margin: 50px auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            background: #007BFF;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contact-box">
+        <h2>Contact Us</h2>
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Subject" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+
+</body>
+</html>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
